@@ -1,0 +1,18 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f8e9;color:#1b4332}
+header{background:#2d6a4f;color:white;padding:18px 30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;margin-left:20px;font-weight:bold}
+.hero{text-align:center;padding:60px 20px;background:#d8f3dc}
+.hero h2{font-size:36px;margin-bottom:15px}
+.btn{display:inline-block;margin-top:20px;background:#2d6a4f;color:white;padding:12px 25px;border-radius:25px;text-decoration:none}
+section{padding:45px 25px;text-align:center}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1000px;margin:30px auto}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.emoji{font-size:55px}
+.price{font-size:22px;font-weight:bold;color:#2d6a4f;margin:10px}
+button{background:#40916c;color:white;border:none;padding:11px 22px;border-radius:25px;cursor:pointer;font-size:16px}
+button:hover{background:#1b4332}
+.form-box{max-width:450px;margin:25px auto;background:white;padding:25px;border-radius:15px;display:flex;flex-direction:column;gap:14px}
+input,select,textarea{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+#cartItems{background:white;max-width:500px;margin:20px auto;padding:20px;border-radius:12px}
+footer{background:#1b4332;color:white;text-align:center;padding:20px}

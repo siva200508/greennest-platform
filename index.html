@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenNest - Online Nursery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🌱 GreenNest</h1>
+<nav>
+<a href="#products">Plants</a>
+<a href="#services">Gardener Services</a>
+<a href="#cart">Cart</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Buy Plants Online, Book Gardeners at Home</h2>
+<p>Quality indoor plants, outdoor plants, seeds, pots and verified gardeners in one place.</p>
+<a href="#products" class="btn">Shop Plants</a>
+</section>
+
+<section id="products">
+<h2>Our Plants & Products</h2>
+<div class="product-grid">
+<div class="card"><div class="emoji">🪴</div><h3>Money Plant</h3><p>Indoor Plant</p><p class="price">₹299</p><button onclick="addToCart('Money Plant',299)">Add to Cart</button></div>
+<div class="card"><div class="emoji">🌹</div><h3>Rose Plant</h3><p>Outdoor Plant</p><p class="price">₹399</p><button onclick="addToCart('Rose Plant',399)">Add to Cart</button></div>
+<div class="card"><div class="emoji">🌿</div><h3>Tulsi Plant</h3><p>Outdoor Plant</p><p class="price">₹199</p><button onclick="addToCart('Tulsi Plant',199)">Add to Cart</button></div>
+<div class="card"><div class="emoji">🌵</div><h3>Cactus</h3><p>Indoor Plant</p><p class="price">₹249</p><button onclick="addToCart('Cactus',249)">Add to Cart</button></div>
+<div class="card"><div class="emoji">🌻</div><h3>Sunflower Seeds</h3><p>Seeds</p><p class="price">₹149</p><button onclick="addToCart('Sunflower Seeds',149)">Add to Cart</button></div>
+<div class="card"><div class="emoji">🏺</div><h3>Ceramic Pot</h3><p>Pots & Planters</p><p class="price">₹499</p><button onclick="addToCart('Ceramic Pot',499)">Add to Cart</button></div>
+</div>
+</section>
+
+<section id="services">
+<h2>Book a Gardener</h2>
+<p>Verified gardeners for home gardening, lawn maintenance and plant care.</p>
+<div class="form-box">
+<input type="text" id="customerName" placeholder="Your Name">
+<input type="tel" id="customerPhone" placeholder="Phone Number">
+<select id="serviceType">
+<option>Home Gardening</option>
+<option>Lawn Maintenance</option>
+<option>Plant Care & Pruning</option>
+</select>
+<input type="date" id="serviceDate">
+<input type="time" id="serviceTime">
+<textarea id="customerAddress" placeholder="Your Address"></textarea>
+<button onclick="bookGardener()">Book Gardener</button>
+</div>
+</section>
+
+<section id="cart">
+<h2>Your Cart</h2>
+<div id="cartItems">Cart is empty</div>
+<h3>Total: ₹<span id="total">0</span></h3>
+<div class="form-box">
+<input type="text" id="orderName" placeholder="Your Name for Order">
+<input type="tel" id="orderPhone" placeholder="Phone Number">
+<textarea id="orderAddress" placeholder="Delivery Address"></textarea>
+<button onclick="placeOrder()">Place Order</button>
+</div>
+</section>
+
+<footer><p>GreenNest - Promoting Green Living 🌿</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
